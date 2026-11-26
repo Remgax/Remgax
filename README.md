@@ -79,7 +79,7 @@ HTML, CSS, Twig, jQuery, REST APIs, CMS integration, metadata workflows, system 
 
 ## Contact
 
-📫 **Email:** [kormany.1993@gmail.com](mailto:kormany.1993@gmail.com)  
+📫 **Email:** [kormany.milan@outlook.com](mailto:kormany.milan@outlook.com)  
 💬 **Discord:** remgax  
 🔗 **LinkedIn:** [linkedin.com/in/kormany-milan](https://www.linkedin.com/in/kormany-milan/)  
 🌍 **Open to remote-first positions or EU relocation**  
